@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@700;800&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  background: #f8f7ff;
+  background-image:
+    radial-gradient(ellipse at 20% 50%, rgba(139, 92, 246, 0.07) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 20%, rgba(99, 102, 241, 0.07) 0%, transparent 60%),
+    radial-gradient(ellipse at 60% 80%, rgba(168, 85, 247, 0.05) 0%, transparent 50%);
+  color: #1e1b4b;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #c4b5fd; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #a78bfa; }
+
+/* Card */
+.glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(139, 92, 246, 0.12);
+  box-shadow: 0 4px 24px rgba(109, 40, 217, 0.06), 0 1px 4px rgba(109, 40, 217, 0.04);
+}
+
+/* Auth card (centered, white, elevated) */
+.auth-card {
+  background: #ffffff;
+  border: 1px solid rgba(139, 92, 246, 0.15);
+  border-radius: 24px;
+  box-shadow:
+    0 20px 60px rgba(109, 40, 217, 0.10),
+    0 4px 16px rgba(109, 40, 217, 0.06),
+    0 0 0 1px rgba(255,255,255,0.8) inset;
+}
+
+/* Input styles */
+.input-field {
+  @apply w-full rounded-xl px-4 py-3 text-sm transition-all duration-200;
+  background: #faf9ff;
+  border: 1.5px solid #e5e1ff;
+  color: #1e1b4b;
+  outline: none;
+}
+.input-field::placeholder { color: #a5a0c8; }
+.input-field:focus {
+  border-color: #8b5cf6;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.12);
+}
+
+/* Button primary */
+.btn-primary {
+  @apply font-medium px-5 py-2.5 rounded-xl text-sm transition-all duration-200
+         disabled:opacity-50 disabled:cursor-not-allowed active:scale-95;
+  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+  color: white;
+  box-shadow: 0 4px 14px rgba(124, 58, 237, 0.35);
+}
+.btn-primary:hover {
+  background: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.45);
+  transform: translateY(-1px);
+}
+
+/* Button ghost */
+.btn-ghost {
+  @apply font-medium px-5 py-2.5 rounded-xl text-sm transition-all duration-200 active:scale-95;
+  background: #f5f3ff;
+  color: #6d28d9;
+  border: 1.5px solid #e5e1ff;
+}
+.btn-ghost:hover {
+  background: #ede9fe;
+  border-color: #c4b5fd;
+}
+
+/* Status badges */
+.badge-todo {
+  background: #f1f5f9;
+  color: #64748b;
+  border: 1px solid #e2e8f0;
+}
+.badge-in-progress {
+  background: #fffbeb;
+  color: #d97706;
+  border: 1px solid #fde68a;
+}
+.badge-done {
+  background: #f0fdf4;
+  color: #16a34a;
+  border: 1px solid #bbf7d0;
+}
+
+/* Shimmer */
+.shimmer {
+  background: linear-gradient(90deg, #f0eeff 25%, #e9e4ff 50%, #f0eeff 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in { animation: fadeIn 0.3s ease-out forwards; }
+
+/* Decorative background dots */
+.bg-dots {
+  background-image: radial-gradient(circle, #d8b4fe 1px, transparent 1px);
+  background-size: 28px 28px;
+  opacity: 0.35;
+}
