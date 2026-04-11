@@ -2,9 +2,9 @@
 
 A production-ready full-stack Task Management application built for the Full Stack Developer Technical Assessment.
 
-**Live Demo:** `https://your-deployment-url.vercel.app`  
-**API Base:** `https://your-api-url.render.com/api`  
-**GitHub:** `https://github.com/yourusername/taskflow`
+**Live Demo:** `https://task-flow-rouge-omega.vercel.app/`  
+**API Base:** ``  
+**GitHub:** `https://github.com/er-pankaj-79/taskflow`
 
 ---
 
